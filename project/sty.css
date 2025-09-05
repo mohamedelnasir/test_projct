@@ -1,0 +1,77 @@
+body
+{
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0px;
+  position: relative;
+  overflow: hidden;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: url(javascript/pexels-falling4utah-1080953.jpg) center/cover no-repeat;
+  
+}
+.back{
+
+  height: 120vh;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  position: absolute;
+  z-index: -1;
+}
+.main
+{
+  
+  background-image: url(javascript/pexels-falling4utah-1080953.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  height: 500px;
+  width: 80%;
+  margin-top: 30px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+  border-radius: 8px;
+  z-index: 100;
+}
+.main header
+{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+
+  
+}
+header a
+{
+  text-decoration: none;
+  margin: 5px;
+  color: #fff;
+}
+.mylesst
+{
+  display:flex;
+  gap: 10px;
+  overflow-x: scroll;
+  scrollbar-width: none;
+  
+}
+.mylesst img {
+  width: 90px;
+  height: 150px;
+  border-radius: 5px;
+}
+section 
+{
+  padding: 20px;
+}
+section button
+{
+  width: 80px;
+  background-color: purple;
+  border: none;
+  padding: 5px;
+  border-radius: 20px;
+  margin-bottom: 100px;
+}
